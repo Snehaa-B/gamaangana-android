@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.gamaangana.ui.home.HomeFragment"
+        android:label="Home"
+        tools:layout="@layout/fragment_home">
+        <action
+            android:id="@+id/action_home_to_hall_detail"
+            app:destination="@id/hallDetailFragment" />
+        <action
+            android:id="@+id/action_home_to_book_facility"
+            app:destination="@id/bookFacilityFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/hallDetailFragment"
+        android:name="com.gamaangana.ui.hall.HallDetailFragment"
+        android:label="Hall"
+        tools:layout="@layout/fragment_hall_detail">
+        <argument
+            android:name="hallId"
+            app:argType="integer" />
+        <action
+            android:id="@+id/action_hall_detail_to_book"
+            app:destination="@id/bookFacilityFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/bookFacilityFragment"
+        android:name="com.gamaangana.ui.booking.BookFacilityFragment"
+        android:label="Book a Facility"
+        tools:layout="@layout/fragment_book_facility">
+        <argument
+            android:name="hallId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+        <argument
+            android:name="slotLabel"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="selectedDate"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/maintenanceFragment"
+        android:name="com.gamaangana.ui.maintenance.MaintenanceFragment"
+        android:label="Maintenance"
+        tools:layout="@layout/fragment_maintenance" />
+
+    <include
+        android:id="@+id/profile_nav_graph"
+        app:graph="@navigation/profile_nav_graph" />
+</navigation>

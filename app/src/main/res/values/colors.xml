@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand colors matching the app design (dark green + cream) -->
+    <color name="color_primary">#1B4332</color>
+    <color name="color_primary_light">#52B788</color>
+    <color name="color_primary_surface">#D8F3DC</color>
+    <color name="color_background">#F5F5EC</color>
+    <color name="color_surface">#FFFFFF</color>
+    <color name="color_on_primary">#FFFFFF</color>
+    <color name="color_text_primary">#1A1A1A</color>
+    <color name="color_text_secondary">#6B7280</color>
+    <color name="color_error">#DC2626</color>
+    <color name="color_warning">#F59E0B</color>
+    <color name="color_success">#16A34A</color>
+    <color name="color_card">#FFFFFF</color>
+    <color name="color_divider">#E5E7EB</color>
+</resources>

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "674099386115",
+    "project_id": "gamaangna",
+    "storage_bucket": "gamaangna.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:674099386115:android:a3d6bd1e16d1d259bf7b36",
+        "android_client_info": {
+          "package_name": "com.gamaangana"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA4LtpyDVqiHGFaP11pCfA6RYXlF2q7dBk"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

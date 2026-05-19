@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+  <style name="Widget.GramaAngana.TextInputLayout.Outlined" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+    <item name="boxStrokeColor">@color/text_input_stroke</item>
+    <item name="hintTextColor">@color/text_input_stroke</item>
+    <item name="android:textColorHint">@color/color_text_secondary</item>
+    <item name="boxStrokeWidth">1dp</item>
+    <item name="boxStrokeWidthFocused">2dp</item>
+  </style>
+
+  <style name="Widget.GramaAngana.TextInputEditText" parent="Widget.AppCompat.EditText">
+    <item name="android:textColor">@color/color_text_primary</item>
+    <item name="android:textColorHint">@color/color_text_secondary</item>
+  </style>
+
+  <style name="Widget.GramaAngana.TextInputLayout.Filled" parent="Widget.MaterialComponents.TextInputLayout.FilledBox">
+    <item name="boxBackgroundColor">@color/color_surface</item>
+    <item name="hintTextColor">@color/color_primary</item>
+    <item name="android:textColorHint">@color/color_text_secondary</item>
+    <item name="boxStrokeColor">@color/color_primary_light</item>
+  </style>
+</resources>

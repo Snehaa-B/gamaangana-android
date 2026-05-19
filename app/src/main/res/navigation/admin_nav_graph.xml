@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/admin_nav_graph"
+    app:startDestination="@id/nav_home">
+
+    <fragment
+        android:id="@+id/nav_home"
+        android:name="com.gamaangana.ui.admin.AdminHomeFragment"
+        android:label="Admin Dashboard"
+        tools:layout="@layout/fragment_admin_home" />
+
+    <fragment
+        android:id="@+id/nav_calendar"
+        android:name="com.gamaangana.ui.admin.AdminCreateHallFragment"
+        android:label="Create Hall"
+        tools:layout="@layout/fragment_admin_create_hall">
+        <action
+            android:id="@+id/action_admin_create_hall_to_hall_bookings"
+            app:destination="@id/admin_hall_bookings" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/admin_hall_bookings"
+        android:name="com.gamaangana.ui.admin.AdminHallBookingsFragment"
+        android:label="Hall Bookings"
+        tools:layout="@layout/fragment_admin_hall_bookings">
+        <argument
+            android:name="hallId"
+            app:argType="integer" />
+        <argument
+            android:name="hallName"
+            app:argType="string"
+            android:defaultValue="" />
+        <argument
+            android:name="hallLocation"
+            app:argType="string"
+            android:defaultValue="" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/nav_maintenance"
+        android:name="com.gamaangana.ui.maintenance.MaintenanceFragment"
+        android:label="Maintenance"
+        tools:layout="@layout/fragment_maintenance" />
+
+    <fragment
+        android:id="@+id/nav_profile"
+        android:name="com.gamaangana.ui.profile.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/fragment_profile" />
+
+</navigation>
